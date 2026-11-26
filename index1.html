@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+    </style>
+</head>
+<body>
+
+    <div id="studentInfo"></div>
+
+    <script>
+        // 1 & 2. Declare and assign variables
+        let studentName = "Sahil khan";
+        let rollNumber = "2601606";
+        let department = "Software emgneering";
+        let semester = "1st Semester";
+
+        // 3 & 4. Display information using innerHTML with headings and paragraphs
+        document.getElementById("studentInfo").innerHTML = 
+            "<h2>Student Profile</h2>" +
+            "<p><b>Name:</b> " + studentName + "</p>" +
+            "<p><b>Roll Number:</b> " + rollNumber + "</p>" +
+            "<p><b>Department:</b> " + department + "</p>" +
+            "<p><b>Semester:</b> " + semester + "</p>";
+    </script>
+
+</body>
+</html>
